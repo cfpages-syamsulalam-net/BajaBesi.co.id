@@ -1,0 +1,1542 @@
+{
+  "site": "https://bajabesi.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/berita/4-perbedaan-baja-ringan-dan-hollow",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/5-faktor-penting-rangka-atap-baja",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/5-jenis-plat-besi-untuk-proyek-konstruksi",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/6-cara-buat-pagar-besi-untuk-rumah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/baja-hollow-vs-besi-hollow",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/baja-ringan-anti-karat",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/beda-besi-dan-baja",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/besi-hollow",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/cara-bedakan-besi-dan-baja",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/cara-pasang-baja-ringan-ke-tembok",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/cegah-karat-pada-baja",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/desain-pagar-besi-hollow",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/inspirasi-baja-ringan-minimalis",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/jenis-besi-untuk-furnitur-outdoor",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/jenis-besi-untuk-pagar",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/kelebihan-dan-kekurangan-baja-ringan",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/kenali-struktur-baja-pada-konstruksi",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/macam-macam-tangga-besi-untuk-hunian-anda",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/perbedaan-baja-besi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/perbedaan-material-baja-besi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/ukuran-besi-hollow-dan-fungsi",
+      "score": 69,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/berita/voute-baja",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/category/artikel/besi-untuk-pintu-rumah/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-bikin-pintu-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-bikin-pintu-lipat-dari-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-buat-pintu-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-buat-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-memasang-engsel-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membersihkan-pintu-besi-berkarat/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-kunci-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-kusen-pintu-besi-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-kusen-pintu-dari-baja-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-pagar-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-pintu-geser-besi-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-pintu-pagar-dari-besi-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuat-rel-pintu-dari-baja-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-membuka-pintu-besi-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-menggunakan-cat-warna-pada-pagar-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-pasang-engsel-pintu-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-pasang-gagang-pintu/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-pasang-pintu-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-pasang-pintu-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cara-pasang-pintu-yang-tepat-untuk-pemula/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/cat-warna-yang-cocok-untuk-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/daun-pintu-dari-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/desain-elegan-dan-fungsi-optimal-dengan-pintu-teralis-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/desain-modern-untuk-pintu-garasi-besi-yang-tahan-lama/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/desain-pintu-besi-minimalis-modern-untuk-tampilan-rumah-yang-elegan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/desain-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/engsel-pintu-besi-modern-untuk-tampilan-yang-elegan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/frame-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/inovasi-terbaru-dalam-desain-engsel-pintu-yang-praktis-dan-estetis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/inovasi-terbaru-dalam-desain-kunci-pintu-yang-stylish-dan-aman/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/inovasi-terkini-dalam-desain-model-pintu-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keamanan-rumah-ditingkatkan-dengan-pintu-besi-yang-kokoh/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keindahan-dan-keamanan-pintu-baja-fortress/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/kelebihan-dan-kekurangan-pintu-besi-hollow/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keunggulan-baja-ringan-dalam-konstruksi-bangunan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keunggulan-pintu-baja-dalam-keamanan-dan-ketahanan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keunggulan-pintu-baja-ringan-untuk-keamanan-rumah-anda/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/keunggulan-pintu-pagar-baja-ringan-untuk-keamanan-rumah-anda/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/kunci-pintu-besi-berkualitas-tinggi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/kusen-pintu-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/kusen-pintu-dari-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/manfaat-besi-dalam-konstruksi-bangunan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/manfaat-besi-hollow-dalam-proyek-infrastruktur-modern/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/mengapa-baja-ringan-menjadi-pilihan-utama-dalam-konstruksi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/mengenal-pintu-rumah-fungsi-dan-desain-yang-tepat/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/menjaga-privasi-dan-keamanan-dengan-pintu-pagar-besi-yang-kokoh/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/model-pintu-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/model-pintu-lipat-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/model-pintu-pagar-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/model-pintu-rumah-besi-baja/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/panduan-praktis-membuat-pintu-sendiri/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/panduan-praktis-mengecat-pagar-besi-dengan-mudah/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pengertian-pintu-dan-fungsinya-dalam-arsitektur/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pentingnya-baja-dalam-pembuatan-alat-berat/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-garasi-mobil/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-garasi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-geser/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-harmonika/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-kawat-nyamuk/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-kokoh-untuk-proteksi-optimal/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-kupu-tarung/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-lipat-minimalis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-lipat/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-minimalis-terbaru/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-plat-tahan-lama-dan-mudah-perawatannya/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-besi-rumah-minimalis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-dari-baja-ringan-solusi-praktis-dan-tahan-lama-untuk-rumah-anda/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-dari-besi-hollow/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-garasi-besi-berkualitas-tinggi-untuk-keamanan-maksimal/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-garasi-dari-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-gerbang-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-geser-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-geser-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-geser-yang-terbuat-dari-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-geser-yang-terbuat-dari-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-kamar-mandi-dari-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-lipat-besi-minimalis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-lipat-dari-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-pagar-besi-minimalis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-pagar-dari-baja-ringan/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-plat-besi-kombinasi-elegan-dan-keamanan-yang-tak-tertandingi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-rumah-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-rumah-dari-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/pintu-utama-dari-baja-dan-besi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/solusi-pintu-lipat-besi-untuk-mengoptimalkan-ruang-di-rumah-anda/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/solusi-praktis-keindahan-dan-kekuatan-besi-minimalis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/category/artikel/tips-cepat-membuka-pintu-tanpa-kunci/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 80,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "title"
+      ]
+    }
+  ]
+}
